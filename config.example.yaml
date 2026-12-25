@@ -1,0 +1,12 @@
+# Example only: every value below is illustrative, not a real deployment.
+# The checker is a pure function; this file documents the evidence shape
+# a caller would assemble before asking for a verdict.
+evidence:
+  directive_kind: proposal        # example: proposal | order | unknown
+  action: stop                    # example: stop | delete | keep | modify
+  target_status: running          # example: running | scheduled | idle | completed | unknown
+  has_dependents: true            # example boolean; omit or null when unknown
+  consequence_items:              # example live-consequence evidence items
+    - "example: a waiter would lose its result"
+    - "example: a scheduled follow-up would never fire"
+  user_approved: false            # example boolean; omit or null when no approval evidence
